@@ -1,0 +1,10 @@
+{
+ "right": 0.85,
+ "up": 1.35,
+ "back": 0.35,
+ "distance": 1.0,
+ "stiffness": 22,
+ "bob": 0.05,
+ "scale": 0.8,
+ "show_in_first_person": false
+}

@@ -1,0 +1,1 @@
+{"loop_ticks": 240, "parts": {"centre": [{"channel": "pos", "axis": "z", "type": "sine", "amp": -0.06, "cycles": 6, "phase": 1}], "float_halo": [{"channel": "pos", "axis": "y", "type": "sine", "amp": 0.45, "cycles": 4, "phase": 7.8}], "float_motes": [{"channel": "pos", "axis": "y", "type": "sine", "amp": 0.45, "cycles": 4, "phase": 9.1}]}, "ribbons": {}}

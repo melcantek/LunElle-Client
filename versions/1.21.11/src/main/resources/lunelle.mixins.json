@@ -1,0 +1,7 @@
+{
+	"required": true,
+	"package": "dev.ner1elle.lunelle.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": ["ItemModelResolverMixin"],
+	"injectors": { "defaultRequire": 1 }
+}

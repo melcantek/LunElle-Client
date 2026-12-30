@@ -1,0 +1,12 @@
+{
+	"schemaVersion": 1,
+	"id": "lunelle",
+	"version": "1.0.0",
+	"name": "LunElle Customizer",
+	"description": "Client-side tool designs, animated 3D cosmetics and presets.",
+	"authors": ["Ner1elle"],
+	"environment": "client",
+	"entrypoints": { "client": ["dev.ner1elle.lunelle.platform.LunElleClient"] },
+	"mixins": ["lunelle.mixins.json"],
+	"depends": { "fabricloader": ">=0.19.3", "minecraft": "26.3", "java": ">=25", "fabric-api": "*" }
+}

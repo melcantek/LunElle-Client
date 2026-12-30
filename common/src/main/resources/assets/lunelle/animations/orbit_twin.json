@@ -1,0 +1,46 @@
+{
+ "loop_ticks": 240,
+ "parts": {
+  "tilt_0": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "spin",
+    "cycles": 0,
+    "amp": 0,
+    "phase": 18
+   }
+  ],
+  "ring_0": [
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 1,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "tilt_1": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "spin",
+    "cycles": 0,
+    "amp": 0,
+    "phase": -24
+   }
+  ],
+  "ring_1": [
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": -1,
+    "amp": 360,
+    "phase": 0
+   }
+  ]
+ },
+ "ribbons": {}
+}

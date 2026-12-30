@@ -1,0 +1,531 @@
+{
+ "cosmetics": [
+  {
+   "id": "celestial_requiem",
+   "name": "Celestial Requiem",
+   "category": "head",
+   "slot": "crown",
+   "theme": "Black & Purple",
+   "description": "Mahkota gotik dengan bulan sabit",
+   "familiar": false
+  },
+  {
+   "id": "azure_divinity",
+   "name": "Azure Divinity",
+   "category": "head",
+   "slot": "crown",
+   "theme": "Silver & Blue",
+   "description": "Mahkota safir dengan tanduk lira",
+   "familiar": false
+  },
+  {
+   "id": "aetherial_crown",
+   "name": "Aetherial Crown",
+   "category": "head",
+   "slot": "crown",
+   "theme": "Silver & Blue",
+   "description": "Mahkota melayang berputar",
+   "familiar": false
+  },
+  {
+   "id": "seraphic_diadem",
+   "name": "Seraphic Diadem",
+   "category": "head",
+   "slot": "tiara",
+   "theme": "White & Gold",
+   "description": "Diadem sayap malaikat",
+   "familiar": false
+  },
+  {
+   "id": "celestial_orbit_halo",
+   "name": "Celestial Orbit Halo",
+   "category": "head",
+   "slot": "halo",
+   "theme": "Silver & Blue",
+   "description": "Dua cincin orbit",
+   "familiar": false
+  },
+  {
+   "id": "celestial_orbit_halo_ascendant",
+   "name": "Orbit Halo Ascendant",
+   "category": "head",
+   "slot": "halo",
+   "theme": "White & Gold",
+   "description": "Tiga cincin relik",
+   "familiar": false
+  },
+  {
+   "id": "eternal_starlight",
+   "name": "Eternal Starlight",
+   "category": "head",
+   "slot": "horns",
+   "theme": "Silver & Blue",
+   "description": "Tanduk rasi bintang",
+   "familiar": false
+  },
+  {
+   "id": "crystal_reverie",
+   "name": "Crystal Reverie",
+   "category": "head",
+   "slot": "horns",
+   "theme": "Crystal",
+   "description": "Tanduk kristal lavender",
+   "familiar": false
+  },
+  {
+   "id": "nocturne_masquerade",
+   "name": "Nocturne Masquerade",
+   "category": "head",
+   "slot": "mask",
+   "theme": "Black & Purple",
+   "description": "Topeng pesta obsidian",
+   "familiar": false
+  },
+  {
+   "id": "lunar_specter",
+   "name": "Lunar Specter",
+   "category": "head",
+   "slot": "mask",
+   "theme": "Silver & Blue",
+   "description": "Topeng bulan",
+   "familiar": false
+  },
+  {
+   "id": "seraphic_wraith",
+   "name": "Seraphic Wraith",
+   "category": "head",
+   "slot": "mask",
+   "theme": "White & Gold",
+   "description": "Topeng porselen bersayap",
+   "familiar": false
+  },
+  {
+   "id": "aurelias_veil",
+   "name": "Aurelia's Veil",
+   "category": "head",
+   "slot": "veil",
+   "theme": "White & Gold",
+   "description": "Kerudung mutiara",
+   "familiar": false
+  },
+  {
+   "id": "eclipse_veil",
+   "name": "Eclipse of Divinity",
+   "category": "head",
+   "slot": "veil",
+   "theme": "Black & Purple",
+   "description": "Kerudung gerhana",
+   "familiar": false
+  },
+  {
+   "id": "nocturne_veil",
+   "name": "Nocturne Veil",
+   "category": "head",
+   "slot": "veil",
+   "theme": "Black & Purple",
+   "description": "Kerudung kristal ungu",
+   "familiar": false
+  },
+  {
+   "id": "lunar_ascendance",
+   "name": "Lunar Ascendance",
+   "category": "head",
+   "slot": "accessory",
+   "theme": "Silver & Blue",
+   "description": "Bulan sabit bercincin",
+   "familiar": false
+  },
+  {
+   "id": "ethereal_seraph",
+   "name": "Ethereal Seraph",
+   "category": "head",
+   "slot": "accessory",
+   "theme": "White & Gold",
+   "description": "Sayap bulu dan kristal",
+   "familiar": false
+  },
+  {
+   "id": "seraphic_wings",
+   "name": "Seraphic Wings",
+   "category": "back",
+   "slot": "wings",
+   "theme": "Silver & Blue",
+   "description": "Sayap bulu mutiara",
+   "familiar": false
+  },
+  {
+   "id": "celestial_eclipse",
+   "name": "Celestial Eclipse",
+   "category": "back",
+   "slot": "wings",
+   "theme": "Black & Purple",
+   "description": "Sayap gerhana",
+   "familiar": false
+  },
+  {
+   "id": "crystal_butterfly",
+   "name": "Crystal Reverie Wings",
+   "category": "back",
+   "slot": "wings",
+   "theme": "Crystal",
+   "description": "Sayap kupu-kupu kristal",
+   "familiar": false
+  },
+  {
+   "id": "cape_sakura",
+   "name": "Cape Sakura",
+   "category": "back",
+   "slot": "cape",
+   "theme": "Pink & Silver",
+   "description": "Jubah merah muda",
+   "familiar": false
+  },
+  {
+   "id": "cape_midnight",
+   "name": "Cape Midnight",
+   "category": "back",
+   "slot": "cape",
+   "theme": "Black & Purple",
+   "description": "Jubah tengah malam",
+   "familiar": false
+  },
+  {
+   "id": "ethereal_ribbon",
+   "name": "Ethereal Ribbon",
+   "category": "back",
+   "slot": "ribbon",
+   "theme": "Silver & Blue",
+   "description": "Pita melayang",
+   "familiar": false
+  },
+  {
+   "id": "blade_aurelia",
+   "name": "Aurelia's Judgment",
+   "category": "back",
+   "slot": "ornament",
+   "theme": "White & Gold",
+   "description": "Pedang Aurelia di punggung",
+   "familiar": false
+  },
+  {
+   "id": "blade_reverie",
+   "name": "Crystal Reverie Blade",
+   "category": "back",
+   "slot": "ornament",
+   "theme": "Crystal",
+   "description": "Pedang kristal di punggung",
+   "familiar": false
+  },
+  {
+   "id": "blade_celestia",
+   "name": "Celestia's Oath Blade",
+   "category": "back",
+   "slot": "ornament",
+   "theme": "Silver & Blue",
+   "description": "Pedang Celestia di punggung",
+   "familiar": false
+  },
+  {
+   "id": "shoulder_seraph",
+   "name": "Shoulder Seraph",
+   "category": "body",
+   "slot": "shoulder",
+   "theme": "White & Gold",
+   "description": "Pelindung bahu bersayap",
+   "familiar": false
+  },
+  {
+   "id": "shoulder_rose",
+   "name": "Shoulder Rose",
+   "category": "body",
+   "slot": "shoulder",
+   "theme": "Pink & Silver",
+   "description": "Pelindung bahu mawar",
+   "familiar": false
+  },
+  {
+   "id": "chest_sapphire",
+   "name": "Chest Sapphire",
+   "category": "body",
+   "slot": "chest",
+   "theme": "Silver & Blue",
+   "description": "Bros safir",
+   "familiar": false
+  },
+  {
+   "id": "chest_rose",
+   "name": "Chest Rose",
+   "category": "body",
+   "slot": "chest",
+   "theme": "Pink & Silver",
+   "description": "Bros merah muda",
+   "familiar": false
+  },
+  {
+   "id": "stars_silver",
+   "name": "Stars Silver",
+   "category": "special",
+   "slot": "stars",
+   "theme": "Silver & Blue",
+   "description": "Bintang mengorbit",
+   "familiar": false
+  },
+  {
+   "id": "stars_rose",
+   "name": "Stars Rose",
+   "category": "special",
+   "slot": "stars",
+   "theme": "Pink & Silver",
+   "description": "Bintang merah muda",
+   "familiar": false
+  },
+  {
+   "id": "orbit_twin",
+   "name": "Orbit Twin",
+   "category": "special",
+   "slot": "orbit",
+   "theme": "Crystal",
+   "description": "Orbit celestial ganda",
+   "familiar": false
+  },
+  {
+   "id": "sigil_lunar",
+   "name": "Sigil Lunar",
+   "category": "special",
+   "slot": "magic",
+   "theme": "Silver & Blue",
+   "description": "Lingkaran sihir bulan",
+   "familiar": false
+  },
+  {
+   "id": "sigil_abyss",
+   "name": "Sigil Abyss",
+   "category": "special",
+   "slot": "magic",
+   "theme": "Black & Purple",
+   "description": "Lingkaran sihir ungu",
+   "familiar": false
+  },
+  {
+   "id": "nocturne",
+   "name": "Nocturne (Familiar)",
+   "category": "special",
+   "slot": "familiar",
+   "theme": "Black & Purple",
+   "description": "Roh kucing astral",
+   "familiar": true
+  },
+  {
+   "id": "luminous_pixie",
+   "name": "Luminous Pixie",
+   "category": "special",
+   "slot": "familiar",
+   "theme": "Pink & Silver",
+   "description": "Peri bercahaya",
+   "familiar": true
+  },
+  {
+   "id": "eclipse_raven",
+   "name": "Eclipse Raven",
+   "category": "special",
+   "slot": "familiar",
+   "theme": "Black & Purple",
+   "description": "Gagak gerhana",
+   "familiar": true
+  }
+ ],
+ "tools": {
+  "swords": [
+   {
+    "id": "celestias_oath",
+    "name": "Celestia's Oath",
+    "frames": 16,
+    "description": "Beranimasi. Desain sword Celestia's Oath"
+   },
+   {
+    "id": "nocturne",
+    "name": "Nocturne",
+    "frames": 16,
+    "description": "Beranimasi. Desain sword Nocturne"
+   },
+   {
+    "id": "aurelias_judgment",
+    "name": "Aurelia's Judgment",
+    "frames": 1,
+    "description": "Desain sword Aurelia's Judgment"
+   },
+   {
+    "id": "frostveil",
+    "name": "Frostveil",
+    "frames": 16,
+    "description": "Beranimasi. Desain sword Frostveil"
+   },
+   {
+    "id": "astral_edge",
+    "name": "Astral Edge",
+    "frames": 16,
+    "description": "Beranimasi. Desain sword Astral Edge"
+   }
+  ],
+  "pickaxes": [
+   {
+    "id": "crystal_breaker",
+    "name": "Crystal Breaker",
+    "frames": 16,
+    "description": "Beranimasi. Desain pickaxe Crystal Breaker"
+   },
+   {
+    "id": "divine_excavator",
+    "name": "Divine Excavator",
+    "frames": 1,
+    "description": "Desain pickaxe Divine Excavator"
+   },
+   {
+    "id": "void_reaper",
+    "name": "Void Reaper",
+    "frames": 16,
+    "description": "Beranimasi. Desain pickaxe Void Reaper"
+   },
+   {
+    "id": "glacial_fang",
+    "name": "Glacial Fang",
+    "frames": 1,
+    "description": "Desain pickaxe Glacial Fang"
+   },
+   {
+    "id": "aether_drill",
+    "name": "Aether Drill",
+    "frames": 16,
+    "description": "Beranimasi. Desain pickaxe Aether Drill"
+   }
+  ],
+  "axes": [
+   {
+    "id": "celestial_cleaver",
+    "name": "Celestial Cleaver",
+    "frames": 1,
+    "description": "Desain axe Celestial Cleaver"
+   },
+   {
+    "id": "eclipse_splitter",
+    "name": "Eclipse Splitter",
+    "frames": 16,
+    "description": "Beranimasi. Desain axe Eclipse Splitter"
+   },
+   {
+    "id": "aurelias_wrath",
+    "name": "Aurelia's Wrath",
+    "frames": 1,
+    "description": "Desain axe Aurelia's Wrath"
+   },
+   {
+    "id": "winters_edge",
+    "name": "Winter's Edge",
+    "frames": 1,
+    "description": "Desain axe Winter's Edge"
+   },
+   {
+    "id": "quantum_hatchet",
+    "name": "Quantum Hatchet",
+    "frames": 16,
+    "description": "Beranimasi. Desain axe Quantum Hatchet"
+   }
+  ],
+  "shovels": [
+   {
+    "id": "moonlit_spade",
+    "name": "Moonlit Spade",
+    "frames": 1,
+    "description": "Desain shovel Moonlit Spade"
+   },
+   {
+    "id": "seraphic_digger",
+    "name": "Seraphic Digger",
+    "frames": 1,
+    "description": "Desain shovel Seraphic Digger"
+   },
+   {
+    "id": "abyssal_shard",
+    "name": "Abyssal Shard",
+    "frames": 1,
+    "description": "Desain shovel Abyssal Shard"
+   },
+   {
+    "id": "glacial_spade",
+    "name": "Glacial Spade",
+    "frames": 1,
+    "description": "Desain shovel Glacial Spade"
+   },
+   {
+    "id": "nova_excavator",
+    "name": "Nova Excavator",
+    "frames": 16,
+    "description": "Beranimasi. Desain shovel Nova Excavator"
+   }
+  ],
+  "hoes": [
+   {
+    "id": "lunar_harvest",
+    "name": "Lunar Harvest",
+    "frames": 1,
+    "description": "Desain hoe Lunar Harvest"
+   },
+   {
+    "id": "edens_grace",
+    "name": "Eden's Grace",
+    "frames": 1,
+    "description": "Desain hoe Eden's Grace"
+   },
+   {
+    "id": "void_blossom",
+    "name": "Void Blossom",
+    "frames": 16,
+    "description": "Beranimasi. Desain hoe Void Blossom"
+   },
+   {
+    "id": "frost_petal",
+    "name": "Frost Petal",
+    "frames": 1,
+    "description": "Desain hoe Frost Petal"
+   },
+   {
+    "id": "aether_cultivator",
+    "name": "Aether Cultivator",
+    "frames": 16,
+    "description": "Beranimasi. Desain hoe Aether Cultivator"
+   }
+  ],
+  "spears": [
+   {
+    "id": "celestial_piercer",
+    "name": "Celestial Piercer",
+    "frames": 1,
+    "description": "Desain spear Celestial Piercer"
+   },
+   {
+    "id": "nocturne_lance",
+    "name": "Nocturne Lance",
+    "frames": 1,
+    "description": "Desain spear Nocturne Lance"
+   },
+   {
+    "id": "seraphic_verdict",
+    "name": "Seraphic Verdict",
+    "frames": 1,
+    "description": "Desain spear Seraphic Verdict"
+   },
+   {
+    "id": "glacial_trident",
+    "name": "Glacial Trident",
+    "frames": 16,
+    "description": "Beranimasi. Desain spear Glacial Trident"
+   },
+   {
+    "id": "astral_vanguard",
+    "name": "Astral Vanguard",
+    "frames": 16,
+    "description": "Beranimasi. Desain spear Astral Vanguard"
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "loop_ticks": 240,
+ "parts": {
+  "brooch": [
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.07,
+    "cycles": 6,
+    "phase": 0
+   }
+  ],
+  "drop": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": 8,
+    "cycles": 5,
+    "phase": 0
+   }
+  ]
+ },
+ "ribbons": {}
+}

@@ -1,0 +1,434 @@
+{
+ "loop_ticks": 240,
+ "parts": {
+  "float": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.55,
+    "cycles": 3,
+    "phase": 0
+   }
+  ],
+  "crown": [
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 1,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "tipgem_0": [
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.14,
+    "cycles": 6,
+    "phase": 0.0
+   }
+  ],
+  "tipgem_1": [
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.14,
+    "cycles": 6,
+    "phase": 0.8
+   }
+  ],
+  "tipgem_2": [
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.14,
+    "cycles": 6,
+    "phase": 1.6
+   }
+  ],
+  "tipgem_3": [
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.14,
+    "cycles": 6,
+    "phase": 2.4
+   }
+  ],
+  "tipgem_4": [
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.14,
+    "cycles": 6,
+    "phase": 3.2
+   }
+  ],
+  "tipgem_5": [
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.14,
+    "cycles": 6,
+    "phase": 4.0
+   }
+  ],
+  "tipgem_6": [
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.14,
+    "cycles": 6,
+    "phase": 4.8
+   }
+  ],
+  "tipgem_7": [
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.14,
+    "cycles": 6,
+    "phase": 5.6
+   }
+  ],
+  "energy_0": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": 0.0
+   }
+  ],
+  "energy_1": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -0.785
+   }
+  ],
+  "energy_2": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -1.571
+   }
+  ],
+  "energy_3": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -2.356
+   }
+  ],
+  "energy_4": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -3.142
+   }
+  ],
+  "energy_5": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -3.927
+   }
+  ],
+  "energy_6": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -4.712
+   }
+  ],
+  "energy_7": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -5.498
+   }
+  ],
+  "energy_8": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -6.283
+   }
+  ],
+  "energy_9": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -7.069
+   }
+  ],
+  "energy_10": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -7.854
+   }
+  ],
+  "energy_11": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -8.639
+   }
+  ],
+  "energy_12": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -9.425
+   }
+  ],
+  "energy_13": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -10.21
+   }
+  ],
+  "energy_14": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -10.996
+   }
+  ],
+  "energy_15": [
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.5,
+    "cycles": 8,
+    "phase": -11.781
+   }
+  ],
+  "orbit_0": [
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": -1,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "crystal_0": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.75,
+    "cycles": 4,
+    "phase": 0.0
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": -3,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "orbit_1": [
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 2,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "crystal_1": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.75,
+    "cycles": 4,
+    "phase": 1.4
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 3,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "orbit_2": [
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": -1,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "crystal_2": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.75,
+    "cycles": 4,
+    "phase": 2.8
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": -3,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "orbit_3": [
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 2,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "crystal_3": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.75,
+    "cycles": 4,
+    "phase": 4.2
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 3,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "orbit_4": [
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": -1,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "crystal_4": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.75,
+    "cycles": 4,
+    "phase": 5.6
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": -3,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "orbit_5": [
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 2,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "crystal_5": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.75,
+    "cycles": 4,
+    "phase": 7.0
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 3,
+    "amp": 360,
+    "phase": 0
+   }
+  ]
+ },
+ "ribbons": {}
+}

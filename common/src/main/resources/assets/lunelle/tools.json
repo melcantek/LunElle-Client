@@ -1,0 +1,164 @@
+{
+ "swords": [
+  {
+   "id": "celestias_oath",
+   "name": "Celestia's Oath",
+   "frames": 16
+  },
+  {
+   "id": "nocturne",
+   "name": "Nocturne",
+   "frames": 16
+  },
+  {
+   "id": "aurelias_judgment",
+   "name": "Aurelia's Judgment",
+   "frames": 1
+  },
+  {
+   "id": "frostveil",
+   "name": "Frostveil",
+   "frames": 16
+  },
+  {
+   "id": "astral_edge",
+   "name": "Astral Edge",
+   "frames": 16
+  }
+ ],
+ "pickaxes": [
+  {
+   "id": "crystal_breaker",
+   "name": "Crystal Breaker",
+   "frames": 16
+  },
+  {
+   "id": "divine_excavator",
+   "name": "Divine Excavator",
+   "frames": 1
+  },
+  {
+   "id": "void_reaper",
+   "name": "Void Reaper",
+   "frames": 16
+  },
+  {
+   "id": "glacial_fang",
+   "name": "Glacial Fang",
+   "frames": 1
+  },
+  {
+   "id": "aether_drill",
+   "name": "Aether Drill",
+   "frames": 16
+  }
+ ],
+ "axes": [
+  {
+   "id": "celestial_cleaver",
+   "name": "Celestial Cleaver",
+   "frames": 1
+  },
+  {
+   "id": "eclipse_splitter",
+   "name": "Eclipse Splitter",
+   "frames": 16
+  },
+  {
+   "id": "aurelias_wrath",
+   "name": "Aurelia's Wrath",
+   "frames": 1
+  },
+  {
+   "id": "winters_edge",
+   "name": "Winter's Edge",
+   "frames": 1
+  },
+  {
+   "id": "quantum_hatchet",
+   "name": "Quantum Hatchet",
+   "frames": 16
+  }
+ ],
+ "shovels": [
+  {
+   "id": "moonlit_spade",
+   "name": "Moonlit Spade",
+   "frames": 1
+  },
+  {
+   "id": "seraphic_digger",
+   "name": "Seraphic Digger",
+   "frames": 1
+  },
+  {
+   "id": "abyssal_shard",
+   "name": "Abyssal Shard",
+   "frames": 1
+  },
+  {
+   "id": "glacial_spade",
+   "name": "Glacial Spade",
+   "frames": 1
+  },
+  {
+   "id": "nova_excavator",
+   "name": "Nova Excavator",
+   "frames": 16
+  }
+ ],
+ "hoes": [
+  {
+   "id": "lunar_harvest",
+   "name": "Lunar Harvest",
+   "frames": 1
+  },
+  {
+   "id": "edens_grace",
+   "name": "Eden's Grace",
+   "frames": 1
+  },
+  {
+   "id": "void_blossom",
+   "name": "Void Blossom",
+   "frames": 16
+  },
+  {
+   "id": "frost_petal",
+   "name": "Frost Petal",
+   "frames": 1
+  },
+  {
+   "id": "aether_cultivator",
+   "name": "Aether Cultivator",
+   "frames": 16
+  }
+ ],
+ "spears": [
+  {
+   "id": "celestial_piercer",
+   "name": "Celestial Piercer",
+   "frames": 1
+  },
+  {
+   "id": "nocturne_lance",
+   "name": "Nocturne Lance",
+   "frames": 1
+  },
+  {
+   "id": "seraphic_verdict",
+   "name": "Seraphic Verdict",
+   "frames": 1
+  },
+  {
+   "id": "glacial_trident",
+   "name": "Glacial Trident",
+   "frames": 16
+  },
+  {
+   "id": "astral_vanguard",
+   "name": "Astral Vanguard",
+   "frames": 16
+  }
+ ]
+}

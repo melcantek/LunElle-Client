@@ -1,0 +1,46 @@
+{
+ "loop_ticks": 240,
+ "parts": {
+  "pauldron_-1": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": -2,
+    "cycles": 4,
+    "phase": 0
+   }
+  ],
+  "charm_-1": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": 9,
+    "cycles": 5,
+    "phase": -1
+   }
+  ],
+  "pauldron_1": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": 2,
+    "cycles": 4,
+    "phase": 0
+   }
+  ],
+  "charm_1": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": 9,
+    "cycles": 5,
+    "phase": 1
+   }
+  ]
+ },
+ "ribbons": {}
+}

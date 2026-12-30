@@ -1,0 +1,472 @@
+{
+ "loop_ticks": 240,
+ "parts": {
+  "centre": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.3,
+    "cycles": 4,
+    "phase": 0
+   },
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.1,
+    "cycles": 8,
+    "phase": 0
+   }
+  ],
+  "aura": [
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.2,
+    "cycles": 8,
+    "phase": 0
+   },
+   {
+    "channel": "alpha",
+    "axis": "x",
+    "type": "sine",
+    "amp": 0.4,
+    "cycles": 8,
+    "phase": 0
+   }
+  ],
+  "wing_-1": [
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "sine",
+    "amp": -24,
+    "cycles": 4,
+    "phase": 0
+   },
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": -5,
+    "cycles": 4,
+    "phase": 0.6
+   },
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.2,
+    "cycles": 4,
+    "phase": 1
+   }
+  ],
+  "feather_-1_0_0": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": -5.0,
+    "cycles": 4,
+    "phase": -0.7
+   }
+  ],
+  "feather_-1_0_1": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": -5.8,
+    "cycles": 4,
+    "phase": -1.15
+   }
+  ],
+  "feather_-1_0_2": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": -6.6,
+    "cycles": 4,
+    "phase": -1.6
+   }
+  ],
+  "feather_-1_0_3": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": -7.4,
+    "cycles": 4,
+    "phase": -2.05
+   }
+  ],
+  "feather_-1_0_4": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": -8.2,
+    "cycles": 4,
+    "phase": -2.5
+   }
+  ],
+  "feather_-1_1_0": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": -5.0,
+    "cycles": 4,
+    "phase": -0.7
+   }
+  ],
+  "feather_-1_1_1": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": -5.8,
+    "cycles": 4,
+    "phase": -1.15
+   }
+  ],
+  "feather_-1_1_2": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": -6.6,
+    "cycles": 4,
+    "phase": -1.6
+   }
+  ],
+  "wing_1": [
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "sine",
+    "amp": 24,
+    "cycles": 4,
+    "phase": 0
+   },
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": 5,
+    "cycles": 4,
+    "phase": 0.6
+   },
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.2,
+    "cycles": 4,
+    "phase": 1
+   }
+  ],
+  "feather_1_0_0": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": 5.0,
+    "cycles": 4,
+    "phase": -0.7
+   }
+  ],
+  "feather_1_0_1": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": 5.8,
+    "cycles": 4,
+    "phase": -1.15
+   }
+  ],
+  "feather_1_0_2": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": 6.6,
+    "cycles": 4,
+    "phase": -1.6
+   }
+  ],
+  "feather_1_0_3": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": 7.4,
+    "cycles": 4,
+    "phase": -2.05
+   }
+  ],
+  "feather_1_0_4": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": 8.2,
+    "cycles": 4,
+    "phase": -2.5
+   }
+  ],
+  "feather_1_1_0": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": 5.0,
+    "cycles": 4,
+    "phase": -0.7
+   }
+  ],
+  "feather_1_1_1": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": 5.8,
+    "cycles": 4,
+    "phase": -1.15
+   }
+  ],
+  "feather_1_1_2": [
+   {
+    "channel": "rot",
+    "axis": "z",
+    "type": "sine",
+    "amp": 6.6,
+    "cycles": 4,
+    "phase": -1.6
+   }
+  ],
+  "mote_orbit": [
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 1,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "mote_0": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.8,
+    "cycles": 3,
+    "phase": 0.0
+   },
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.35,
+    "cycles": 4,
+    "phase": 0
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 3,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "mote_1": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.8,
+    "cycles": 3,
+    "phase": 1.7
+   },
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.35,
+    "cycles": 4,
+    "phase": 1
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 3,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "mote_2": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.8,
+    "cycles": 3,
+    "phase": 3.4
+   },
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.35,
+    "cycles": 4,
+    "phase": 2
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 3,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "mote_3": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.8,
+    "cycles": 3,
+    "phase": 5.1
+   },
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.35,
+    "cycles": 4,
+    "phase": 3
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 3,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "mote_4": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.8,
+    "cycles": 3,
+    "phase": 6.8
+   },
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.35,
+    "cycles": 4,
+    "phase": 4
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 3,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "mote_5": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.8,
+    "cycles": 3,
+    "phase": 8.5
+   },
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.35,
+    "cycles": 4,
+    "phase": 5
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 3,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "mote_6": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.8,
+    "cycles": 3,
+    "phase": 10.2
+   },
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.35,
+    "cycles": 4,
+    "phase": 6
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 3,
+    "amp": 360,
+    "phase": 0
+   }
+  ],
+  "mote_7": [
+   {
+    "channel": "pos",
+    "axis": "y",
+    "type": "sine",
+    "amp": 0.8,
+    "cycles": 3,
+    "phase": 11.9
+   },
+   {
+    "channel": "scale",
+    "axis": "all",
+    "type": "sine",
+    "amp": 0.35,
+    "cycles": 4,
+    "phase": 7
+   },
+   {
+    "channel": "rot",
+    "axis": "y",
+    "type": "spin",
+    "cycles": 3,
+    "amp": 360,
+    "phase": 0
+   }
+  ]
+ },
+ "ribbons": {}
+}

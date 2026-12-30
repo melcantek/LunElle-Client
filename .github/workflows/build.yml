@@ -1,0 +1,36 @@
+name: build
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  core-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - name: Test shared code and assets
+        run: |
+          curl -sSfL -o gson.jar https://repo1.maven.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar
+          javac -cp gson.jar -d build/test $(find common/src -name '*.java')
+          java -Djava.awt.headless=true -cp build/test:gson.jar:common/src/main/resources CoreTest build/screenshots
+      - uses: actions/upload-artifact@v4
+        with: { name: menu-screenshots, path: build/screenshots }
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false      # one version failing must not hide the other
+      matrix:
+        include:
+          - { minecraft: '1.21.11', java: '21', gradle: '9.2.1' }
+          - { minecraft: '26.3', java: '25', gradle: '9.9.2' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '${{ matrix.java }}' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '${{ matrix.gradle }}' }
+      - run: gradle build --stacktrace
+        working-directory: versions/${{ matrix.minecraft }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lunelle-mc${{ matrix.minecraft }}
+          path: versions/${{ matrix.minecraft }}/build/libs/*.jar
