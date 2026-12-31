@@ -82,9 +82,9 @@ final class WorldCosmetics {
 			PoseStack pose = context.poseStack();
 			pose.pushPose();
 			pose.translate(motion.x - camera.x, motion.y + Math.sin(seconds * 2.1) * cfg.bob - camera.y, motion.z - camera.z);
-			pose.mulPose(Axis.YP.rotationDegrees(180 - motion.yaw));
-			pose.mulPose(Axis.ZP.rotationDegrees(-roll));
-			pose.mulPose(Axis.XP.rotationDegrees(-pitch));
+			pose.rotateDegrees(Axis.YP, 180 - motion.yaw);
+			pose.rotateDegrees(Axis.ZP, -roll);
+			pose.rotateDegrees(Axis.XP, -pitch);
 			pose.scale(cfg.scale / 16, cfg.scale / 16, cfg.scale / 16);
 			float time = rig.time((float) (seconds * 20), settings);
 			context.submitNodeCollector().submitCustomGeometry(pose, RenderTypes.entityTranslucent(
@@ -103,8 +103,8 @@ final class WorldCosmetics {
 		for (Catalog.Cosmetic cosmetic : LunElleClient.state.equipped()) {
 			Rig rig = Rig.get(cosmetic.id);
 			Rig.Particles p = rig == null ? null : rig.particles();
-			if (p == null || time % p.interval_ticks != 0) continue;
-			float[] point = p.points[mc.level.random.nextInt(p.points.length)];
+			if (p == null || !p.valid() || time % p.interval_ticks != 0) continue;
+			float[] point = p.points[mc.level.getRandom().nextInt(p.points.length)];
 			double unit = PIXEL, x = player.getX(), y = player.getY() + 24 * PIXEL, z = player.getZ();
 			double yaw = Math.toRadians(player.yBodyRot);
 			if (cosmetic.familiar) {

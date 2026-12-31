@@ -103,7 +103,7 @@ final class WorldCosmetics {
 		for (Catalog.Cosmetic cosmetic : LunElleClient.state.equipped()) {
 			Rig rig = Rig.get(cosmetic.id);
 			Rig.Particles p = rig == null ? null : rig.particles();
-			if (p == null || time % p.interval_ticks != 0) continue;
+			if (p == null || !p.valid() || time % p.interval_ticks != 0) continue;
 			float[] point = p.points[mc.level.random.nextInt(p.points.length)];
 			double unit = PIXEL, x = player.getX(), y = player.getY() + 24 * PIXEL, z = player.getZ();
 			double yaw = Math.toRadians(player.yBodyRot);
