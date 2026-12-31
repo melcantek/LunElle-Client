@@ -1,5 +1,6 @@
 package dev.ner1elle.lunelle.platform;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import com.mojang.blaze3d.platform.NativeImage;
 import dev.ner1elle.lunelle.core.Catalog;
 import dev.ner1elle.lunelle.core.ui.Gfx;
@@ -96,7 +97,7 @@ public final class MenuScreen extends Screen implements Gfx {
 
 	@Override
 	public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick) {
-		if (event.button() == 0) {
+		if (event.button() == InputConstants.MOUSE_BUTTON_LEFT) {
 			menu.press(event.x(), event.y());
 			return true;
 		}
